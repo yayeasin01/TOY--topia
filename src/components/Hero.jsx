@@ -13,7 +13,7 @@ export default function Hero(){
           </div>
         </div>
         <div className="flex justify-center">
-          <img className="w-72 md:w-96 drop-shadow" src="https://i.ibb.co/YbG2gQ9/lego.png" alt="hero toy"/>
+          <img className="w-72 md:w-96 drop-shadow" src="/images/header.jpg" alt="hero toy"/>
         </div>
       </div>
     </section>
